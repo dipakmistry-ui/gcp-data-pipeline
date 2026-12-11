@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data, cloud keys and Terraform state
+*.parquet
+*.csv
+*.csv.gz
+*.duckdb
+*credentials*.json
+*-key.json
+keys/
+.terraform/
+*.tfstate*
+*.tfvars
